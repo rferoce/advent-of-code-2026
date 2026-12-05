@@ -20,7 +20,7 @@ name:               advent-of-code2026
 -- PVP summary:     +-+------- breaking API changes
 --                  | | +----- non-breaking API additions
 --                  | | | +--- code changes with no API change
-version:            0.1.0.0
+version:            0.1.1.0
 
 -- A short (one-line) description of the package.
 -- synopsis:
@@ -59,7 +59,9 @@ library
     import:           warnings
 
     -- Modules exported by the library.
-    exposed-modules:  MyLib
+    exposed-modules:
+        MyLib
+        Day01
 
     -- Modules included in this library but not exported.
     -- other-modules:
@@ -125,4 +127,8 @@ test-suite advent-of-code2026-test
     -- Test dependencies.
     build-depends:
         base ^>=4.20.2.0,
-        advent-of-code2026
+        advent-of-code2026,
+        HUnit >=1.6 && <1.7
+
+    other-modules:
+        Day01Spec
