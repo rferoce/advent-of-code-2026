@@ -1,4 +1,4 @@
-module Day01Spec (tests) where
+module Day01Spec (testsDay1) where
 
 import Test.HUnit
 import Day01 (part1, part2, findMaxCountedTopThree, findMinCountedTopThree, countNumbers)
@@ -6,8 +6,8 @@ import Day01 (part1, part2, findMaxCountedTopThree, findMinCountedTopThree, coun
 testInput :: String
 testInput = "57\n55\n57\n76\n78\n57\n45\n43\n78\n43\n76\n43\n78\n57\n45\n57\n76\n43\n43\n76" 
 
-tests :: Test
-tests = TestList
+testsDay1 :: Test
+testsDay1 = TestList
     [ "Part 1" ~: 186276 ~=? part1 testInput
     , "Part 2" ~: 193050 ~=? part2 testInput
     , "Find max counted top three" ~: [(57, 6), (67, 4), (43, 4)] ~=? findMaxCountedTopThree [(57, 6), (55, 1), (43, 4), (78, 3), (45, 2), (67, 4)] []
