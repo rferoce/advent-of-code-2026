@@ -1,4 +1,12 @@
-module Main (main) where
+module Main where
+
+import Test.HUnit
+import Day01Spec (tests)
 
 main :: IO ()
-main = putStrLn "Test suite not yet implemented."
+main = do
+    counts <- runTestTT tests
+    
+    if errors counts + failures counts == 0
+        then putStrLn "All tests passed!"
+        else fail "Some tests failed."
