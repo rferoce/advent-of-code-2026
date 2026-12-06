@@ -1,6 +1,7 @@
 module Main where
 
-import Day01 (part1, part2)
+import qualified Day01
+import qualified Day02
 
 main :: IO ()
 main = do
@@ -9,5 +10,7 @@ main = do
     putStrLn "Advent of Code 2026"
     putStrLn "-------------------"
 
-    putStrLn $ "Day 1 - Part 1: " ++ show (part1 input)
-    putStrLn $ "Day 1 - Part 2: " ++ show (part2 input)
+    putStrLn $ "Day 1 - Part 1: " ++ show (Day01.part1 input)
+    putStrLn $ "Day 1 - Part 2: " ++ show (Day01.part2 input)
+    putStrLn $ "Day 2 - Part 1: " ++ show (Day02.part1 input)
+    putStrLn $ "Day 2 - Part 2: " ++ show (Day02.part2 input)
