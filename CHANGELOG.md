@@ -1,5 +1,11 @@
 # Revision history for advent-of-code2026
 
+## 2.0.0.0 -- 2026-12-08
+
+* Implemented Day 2 Part 2 and added its result to the executable output.
+* Added Day 2 Part 2 examples, helper-function tests, exception tests, and the final-answer test.
+* Organized executable output by day and corrected the Day 2 Part 1 argument order.
+
 ## 0.1.2.0 -- 2026-12-06
 
 * Added the Day 2 Part 1 solution and input data.
