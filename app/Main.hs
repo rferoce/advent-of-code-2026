@@ -22,3 +22,8 @@ main = do
     putStrLn $ "Day 2 - Part 1: " ++ show (Day02.part1 inputDay2 "roygbv")
     putStrLn $ "Day 2 - Part 2: " ++ show (Day02.part2 inputDay2 "roygbv")
     putStrLn "-------------------\n"
+
+    putStrLn "Answers for Day 3"
+    putStrLn "-------------------"
+    -- putStrLn $ "Day 2 - Part 2: " ++ show (Day02.part2 inputDay2 "roygbv")
+    putStrLn "-------------------\n"

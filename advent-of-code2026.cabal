@@ -63,6 +63,7 @@ library
         MyLib
         Day01
         Day02
+        Day03
 
     -- Modules included in this library but not exported.
     -- other-modules:
@@ -134,3 +135,4 @@ test-suite advent-of-code2026-test
     other-modules:
         Day01Spec
         Day02Spec
+        Day03Spec
