@@ -7,6 +7,9 @@ part1 input = do
   let treeCoordinates = findTrees extendedMap
   checkSquares treeCoordinates
 
+part2 :: String -> Int
+part2 _ = 0
+
 checkSquares :: [(Int, Int)] -> Int
 checkSquares [] = 0
 checkSquares ((x, y) : zs) =

@@ -28,4 +28,5 @@ main = do
   putStrLn "Answers for Day 3"
   putStrLn "-------------------"
   putStrLn $ "Day 3 - Part 1: " ++ show (Day03.part1 inputDay3)
+  putStrLn $ "Day 3 - Part 2: " ++ show (Day03.part2 inputDay3)
   putStrLn "-------------------\n"
