@@ -1,5 +1,12 @@
 # Revision history for advent-of-code2026
 
+## 2.0.1.0 -- 2026-12-18
+
+* Completed Day 2 Part 1 and added its final-answer and example test coverage.
+* Added Day 2 input data and executable output.
+* Initialized Day 3 support, including the Day 3 module, input data, tests, and executable output.
+* Updated test and source formatting and ignored additional local build or editor files.
+
 ## 2.0.0.0 -- 2026-12-08
 
 * Implemented Day 2 Part 2 and added its result to the executable output.
