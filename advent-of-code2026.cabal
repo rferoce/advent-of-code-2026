@@ -20,7 +20,7 @@ name:               advent-of-code2026
 -- PVP summary:     +-+------- breaking API changes
 --                  | | +----- non-breaking API additions
 --                  | | | +--- code changes with no API change
-version:            2.0.0.0
+version:            2.0.1.0
 
 -- A short (one-line) description of the package.
 -- synopsis:
@@ -63,6 +63,7 @@ library
         MyLib
         Day01
         Day02
+        Day03
 
     -- Modules included in this library but not exported.
     -- other-modules:
@@ -134,3 +135,4 @@ test-suite advent-of-code2026-test
     other-modules:
         Day01Spec
         Day02Spec
+        Day03Spec
