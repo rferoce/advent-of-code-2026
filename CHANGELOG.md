@@ -2,10 +2,9 @@
 
 ## 2.0.1.0 -- 2026-12-18
 
-* Completed Day 2 Part 1 and added its final-answer and example test coverage.
-* Added Day 2 input data and executable output.
-* Initialized Day 3 support, including the Day 3 module, input data, tests, and executable output.
-* Updated test and source formatting and ignored additional local build or editor files.
+* Completed Day 3 Part 1 and added example and final-answer test coverage.
+* Added Day 3 input data and executable output.
+* Exported the Day03 module and included it in the test suite.
 
 ## 2.0.0.0 -- 2026-12-08
 
